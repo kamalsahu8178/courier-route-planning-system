@@ -1,0 +1,29 @@
+{
+  "hub": "CentralHub",
+  "capacity_kg": 20,
+  "shipments": [
+    {"code": "S1", "wt": 6, "revenue": 75, "urgency": 3, "zone": "East"},
+    {"code": "S2", "wt": 5, "revenue": 60, "urgency": 2, "zone": "North"},
+    {"code": "S3", "wt": 8, "revenue": 95, "urgency": 3, "zone": "Harbor"},
+    {"code": "S4", "wt": 4, "revenue": 45, "urgency": 1, "zone": "West"},
+    {"code": "S5", "wt": 7, "revenue": 85, "urgency": 2, "zone": "South"},
+    {"code": "S6", "wt": 3, "revenue": 40, "urgency": 3, "zone": "Midtown"},
+    {"code": "S7", "wt": 9, "revenue": 110, "urgency": 2, "zone": "TechPark"},
+    {"code": "S8", "wt": 4, "revenue": 55, "urgency": 1, "zone": "North"},
+    {"code": "S9", "wt": 5, "revenue": 50, "urgency": 2, "zone": "Harbor"}
+  ],
+  "roads": [
+    ["CentralHub", "North", 5],
+    ["CentralHub", "Midtown", 3],
+    ["CentralHub", "West", 7],
+    ["Midtown", "East", 4],
+    ["Midtown", "South", 6],
+    ["North", "East", 5],
+    ["North", "TechPark", 8],
+    ["East", "Harbor", 6],
+    ["South", "West", 4],
+    ["South", "Harbor", 7],
+    ["Harbor", "TechPark", 5],
+    ["West", "TechPark", 11]
+  ]
+}

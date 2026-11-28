@@ -1,0 +1,7 @@
+PASS  stable_merge_sort matches sorted() on 250 random lists (stability verified)
+PASS  select_optimal_load equals brute-force knapsack on 200 random cases
+PASS  RoadNetwork Dijkstra matches Bellman-Ford on 100 random networks
+PASS  tours are valid round-trips; 2-Opt never worse than Nearest-Neighbour
+      worst ratio vs exact TSP (60 cases, 3-7 stops): Nearest-Neighbour x1.26, 2-Opt x1.10
+
+All verification checks passed.

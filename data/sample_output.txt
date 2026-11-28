@@ -1,0 +1,61 @@
+================================================================
+ SWIFTDISPATCH -- SMART PARCEL & ROUTE OPTIMIZATION SYSTEM
+================================================================
+Dispatch Hub: CentralHub | Van Capacity: 20 kg
+
+Prioritized Shipment Manifest (urgency high -> low):
+  Code     Wt  Revenue  Urgency  Zone
+  S3        8       95        3  Harbor
+  S1        6       75        3  East
+  S6        3       40        3  Midtown
+  S7        9      110        2  TechPark
+  S5        7       85        2  South
+  S2        5       60        2  North
+  S9        5       50        2  Harbor
+  S8        4       55        1  North
+  S4        4       45        1  West
+
+DP Matrix (rows = shipments considered, columns = capacity in kg):
+Item             0    1    2    3    4    5    6    7    8    9   10   11   12   13   14   15   16   17   18   19   20
+(empty)          0    0    0    0    0    0    0    0    0    0    0    0    0    0    0    0    0    0    0    0    0
+S3 (w=8)         0    0    0    0    0    0    0    0   95   95   95   95   95   95   95   95   95   95   95   95   95
+S1 (w=6)         0    0    0    0    0    0   75   75   95   95   95   95   95   95  170  170  170  170  170  170  170
+S6 (w=3)         0    0    0   40   40   40   75   75   95  115  115  135  135  135  170  170  170  210  210  210  210
+S7 (w=9)         0    0    0   40   40   40   75   75   95  115  115  135  150  150  170  185  185  210  225  225  245
+S5 (w=7)         0    0    0   40   40   40   75   85   95  115  125  135  150  160  170  185  200  210  225  235  245
+S2 (w=5)         0    0    0   40   40   60   75   85  100  115  125  135  150  160  175  185  200  210  225  235  245
+S9 (w=5)         0    0    0   40   40   60   75   85  100  115  125  135  150  160  175  185  200  210  225  235  245
+S8 (w=4)         0    0    0   40   55   60   75   95  100  115  130  140  155  170  180  190  205  215  230  240  255
+S4 (w=4)         0    0    0   40   55   60   75   95  100  115  130  140  155  170  180  190  205  215  230  240  255
+Optimal revenue at capacity 20 kg: 255
+
+----------------------------------------------------------------
+ DISPATCH #1
+----------------------------------------------------------------
+Manifest      : S1, S6, S5, S8
+Payload       : 20/20 kg | Total Revenue: 255
+Stop Sequence : CentralHub -> North -> East -> Midtown -> South -> CentralHub
+Road Traversal: CentralHub -> North -> East -> Midtown -> South -> Midtown -> CentralHub
+Trip Distance : 29 km (nearest-neighbour baseline: 35 km)
+
+----------------------------------------------------------------
+ DISPATCH #2
+----------------------------------------------------------------
+Manifest      : S7, S2, S9
+Payload       : 19/20 kg | Total Revenue: 220
+Stop Sequence : CentralHub -> North -> TechPark -> Harbor -> CentralHub
+Road Traversal: CentralHub -> North -> TechPark -> Harbor -> East -> Midtown -> CentralHub
+Trip Distance : 31 km (nearest-neighbour baseline: 31 km)
+
+----------------------------------------------------------------
+ DISPATCH #3
+----------------------------------------------------------------
+Manifest      : S3, S4
+Payload       : 12/20 kg | Total Revenue: 140
+Stop Sequence : CentralHub -> West -> Harbor -> CentralHub
+Road Traversal: CentralHub -> West -> South -> Harbor -> East -> Midtown -> CentralHub
+Trip Distance : 31 km (nearest-neighbour baseline: 31 km)
+
+================================================================
+ Total Dispatches: 3 | Combined Distance: 91 km
+================================================================

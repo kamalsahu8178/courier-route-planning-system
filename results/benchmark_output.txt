@@ -1,0 +1,26 @@
+SwiftDispatch Benchmark (van_capacity=250 kg, best of 3 trials)
+
+Experiment A: End-to-End Pipeline Runtime vs Shipments (ms)
+-----------------------------------------------------------
+           shipments                 zones         stops_in_trip               sort_ms           knapsack_ms           dijkstra_ms  nearest_neighbour_ms
+                  15                    12                     6                 0.028                 0.574                 0.119                 0.005
+                  60                    30                    21                 0.155                 1.918                 1.306                 0.036
+                 120                    60                    33                 0.355                 3.617                 3.281                 0.082
+                 300                   150                    53                 1.094                 9.527                19.627                 0.341
+                 600                   300                    73                 2.487                21.105                50.974                 0.384
+                1200                   600                   110                 5.182                41.285               152.632                 1.060
+                2400                  1200                   141                13.722                85.157               453.498                 2.435
+CSV saved: results/pipeline_runtime.csv
+SVG chart saved: results/pipeline_runtime.svg
+
+Experiment B: Route Planning Runtime & Tour Length vs Stops
+-----------------------------------------------------------
+               stops           dijkstra_ms  nearest_neighbour_ms            two_opt_ms          nn_length_km     two_opt_length_km             saved_pct
+                   6                 0.118                 0.009                 0.099                    82                    71                13.415
+                  12                 0.273                 0.014                 0.586                    73                    62                15.068
+                  24                 1.581                 0.066                 2.644                   250                   234                 6.400
+                  48                 4.500                 0.172                37.925                   427                   351                17.799
+                  90                16.536                 0.556               264.550                   829                   725                12.545
+                 130                33.403                 1.149              1143.210                  1247                  1076                13.713
+CSV saved: results/route_runtime.csv
+SVG chart saved: results/route_runtime.svg

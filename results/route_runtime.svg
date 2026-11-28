@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="460" viewBox="0 0 780 460" style="background:#ffffff;font-family:Segoe UI,Arial,sans-serif">
+<text x="390.0" y="28" text-anchor="middle" font-size="16" font-weight="600" fill="#111827">Experiment B: Route Planning Runtime vs Delivery Stops</text>
+<line x1="80" y1="400.0" x2="750" y2="400.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="70" y="404.0" text-anchor="end" font-size="11" fill="#4b5563">0.001</text>
+<line x1="80" y1="350.3" x2="750" y2="350.3" stroke="#e5e7eb" stroke-width="1"/>
+<text x="70" y="354.3" text-anchor="end" font-size="11" fill="#4b5563">0.01</text>
+<line x1="80" y1="300.6" x2="750" y2="300.6" stroke="#e5e7eb" stroke-width="1"/>
+<text x="70" y="304.6" text-anchor="end" font-size="11" fill="#4b5563">0.1</text>
+<line x1="80" y1="250.9" x2="750" y2="250.9" stroke="#e5e7eb" stroke-width="1"/>
+<text x="70" y="254.9" text-anchor="end" font-size="11" fill="#4b5563">1</text>
+<line x1="80" y1="201.1" x2="750" y2="201.1" stroke="#e5e7eb" stroke-width="1"/>
+<text x="70" y="205.1" text-anchor="end" font-size="11" fill="#4b5563">10</text>
+<line x1="80" y1="151.4" x2="750" y2="151.4" stroke="#e5e7eb" stroke-width="1"/>
+<text x="70" y="155.4" text-anchor="end" font-size="11" fill="#4b5563">100</text>
+<line x1="80" y1="101.7" x2="750" y2="101.7" stroke="#e5e7eb" stroke-width="1"/>
+<text x="70" y="105.7" text-anchor="end" font-size="11" fill="#4b5563">1000</text>
+<line x1="80" y1="52.0" x2="750" y2="52.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="70" y="56.0" text-anchor="end" font-size="11" fill="#4b5563">10000</text>
+<line x1="80.0" y1="52" x2="80.0" y2="400" stroke="#f3f4f6" stroke-width="1"/>
+<text x="80.0" y="420" text-anchor="middle" font-size="11" fill="#4b5563">6</text>
+<line x1="112.4" y1="52" x2="112.4" y2="400" stroke="#f3f4f6" stroke-width="1"/>
+<text x="112.4" y="420" text-anchor="middle" font-size="11" fill="#4b5563">12</text>
+<line x1="177.3" y1="52" x2="177.3" y2="400" stroke="#f3f4f6" stroke-width="1"/>
+<text x="177.3" y="420" text-anchor="middle" font-size="11" fill="#4b5563">24</text>
+<line x1="306.9" y1="52" x2="306.9" y2="400" stroke="#f3f4f6" stroke-width="1"/>
+<text x="306.9" y="420" text-anchor="middle" font-size="11" fill="#4b5563">48</text>
+<line x1="533.9" y1="52" x2="533.9" y2="400" stroke="#f3f4f6" stroke-width="1"/>
+<text x="533.9" y="420" text-anchor="middle" font-size="11" fill="#4b5563">90</text>
+<line x1="750.0" y1="52" x2="750.0" y2="400" stroke="#f3f4f6" stroke-width="1"/>
+<text x="750.0" y="420" text-anchor="middle" font-size="11" fill="#4b5563">130</text>
+<rect x="80" y="52" width="670" height="348" fill="none" stroke="#9ca3af" stroke-width="1.2"/>
+<text x="415.0" y="446" text-anchor="middle" font-size="13" fill="#1f2937">Number of Delivery Stops</text>
+<text x="20" y="226.0" text-anchor="middle" font-size="13" fill="#1f2937" transform="rotate(-90 20 226.0)">Runtime (ms, log scale)</text>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.2" points="80.0,308.3 112.4,278.6 177.3,247.5 306.9,214.7 533.9,191.0 750.0,175.2"/>
+<circle cx="80.0" cy="308.3" r="3.8" fill="#2563eb"/>
+<circle cx="112.4" cy="278.6" r="3.8" fill="#2563eb"/>
+<circle cx="177.3" cy="247.5" r="3.8" fill="#2563eb"/>
+<circle cx="306.9" cy="214.7" r="3.8" fill="#2563eb"/>
+<circle cx="533.9" cy="191.0" r="3.8" fill="#2563eb"/>
+<circle cx="750.0" cy="175.2" r="3.8" fill="#2563eb"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="2.2" points="80.0,364.0 112.4,341.5 177.3,317.5 306.9,278.2 533.9,252.5 750.0,248.0"/>
+<circle cx="80.0" cy="364.0" r="3.8" fill="#dc2626"/>
+<circle cx="112.4" cy="341.5" r="3.8" fill="#dc2626"/>
+<circle cx="177.3" cy="317.5" r="3.8" fill="#dc2626"/>
+<circle cx="306.9" cy="278.2" r="3.8" fill="#dc2626"/>
+<circle cx="533.9" cy="252.5" r="3.8" fill="#dc2626"/>
+<circle cx="750.0" cy="248.0" r="3.8" fill="#dc2626"/>
+<polyline fill="none" stroke="#059669" stroke-width="2.2" points="80.0,301.9 112.4,262.9 177.3,231.4 306.9,173.5 533.9,132.7 750.0,99.9"/>
+<circle cx="80.0" cy="301.9" r="3.8" fill="#059669"/>
+<circle cx="112.4" cy="262.9" r="3.8" fill="#059669"/>
+<circle cx="177.3" cy="231.4" r="3.8" fill="#059669"/>
+<circle cx="306.9" cy="173.5" r="3.8" fill="#059669"/>
+<circle cx="533.9" cy="132.7" r="3.8" fill="#059669"/>
+<circle cx="750.0" cy="99.9" r="3.8" fill="#059669"/>
+<rect x="96" y="66" width="215" height="76" rx="4" fill="#ffffff" fill-opacity="0.92" stroke="#d1d5db"/>
+<line x1="106" y1="80" x2="124" y2="80" stroke="#2563eb" stroke-width="2.4"/>
+<circle cx="115" cy="80" r="3.2" fill="#2563eb"/>
+<text x="132" y="84" font-size="12" fill="#111827">Dijkstra (Distance Matrix)</text>
+<line x1="106" y1="100" x2="124" y2="100" stroke="#dc2626" stroke-width="2.4"/>
+<circle cx="115" cy="100" r="3.2" fill="#dc2626"/>
+<text x="132" y="104" font-size="12" fill="#111827">Nearest-Neighbour</text>
+<line x1="106" y1="120" x2="124" y2="120" stroke="#059669" stroke-width="2.4"/>
+<circle cx="115" cy="120" r="3.2" fill="#059669"/>
+<text x="132" y="124" font-size="12" fill="#111827">2-Opt Improvement</text>
+</svg>
